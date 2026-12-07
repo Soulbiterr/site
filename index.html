@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musifindee - POA</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- CABEÇALHO -->
+        <header class="box">
+            <h1>Musifindee</h1>
+            <nav>
+                <a href="#">Inicio</a>
+                <a href="#lojas">Lojas de CDs</a>
+                <a href="#shows">Shows</a>
+                <a href="#mapa">Mapa</a>
+            </nav>
+        </header>
+
+        <!-- TÍTULO E PESQUISA -->
+        <section class="hero">
+            <h2>Descubra novas lojas de<br>CDs e shows em POA</h2>
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                </svg>
+                <input type="text" id="searchInput" placeholder="Pesquise por nome ou categoria...">
+            </div>
+        </section>
+
+        <!-- MAPA (Link para o Google Maps) -->
+        <section class="box map-section" id="mapa">
+            <h3>
+                <svg style="width:30px; height:30px; fill:none; stroke:var(--preto); stroke-width:2;" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Mapa
+            </h3>
+            <!-- Link real para o Google Maps buscando os locais em POA -->
+            <a href="https://www.google.com/maps/search/lojas+de+discos+e+casas+de+show+em+Porto+Alegre" target="_blank" class="map-link">
+                <div class="map-placeholder">
+                    <span class="map-tooltip">Clique para abrir no Google Maps</span>
+                </div>
+            </a>
+        </section>
+
+        <!-- SEÇÃO 1: SHOWS E EVENTOS -->
+        <section class="box highlights" id="shows">
+            <h3>
+                <svg class="star-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+                Shows e Eventos
+            </h3>
+            
+            <div class="cards-grid" id="showsGrid">
+                <div class="card searchable-card" data-name="Divina Comedia" data-category="shows">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLesIE19uR48_HPYG1yC0o5J0Gxk7AHpwzBYkJmRqUrfQ6gw1-PCluiR2HjPa9KDfh1j1uksrG6rd0yV9xKCjkprh6TQ_LQUPJsTDavoWNhDJzG_IPe-BZ-5xbKlnCww4k50A4fi=w408-h306-k-no" alt="Palco de Show">
+                    </div>
+                    <div class="card-title">Divina Comedia</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        4.5
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Opinião Bar" data-category="shows">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdmNwJ5bMu0D6ISM4mjvIp2cKH4k1eAY4OYwId-M4TEryTPUVsrxRgqNA6EfrNlOdLuTBQZW-PBV1sWxojCPiAL45--qCANhUYfTYg1z_-XzNXoAP7qa8RYpk1wLRCE9y20ZCdLzg=w426-h240-k-no">
+                    </div>
+                    <div class="card-title">Opinião Bar</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        4.5
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Araújo Vianna" data-category="shows">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLctbL93WHwcymIHnLeIwRzde2YKAwluetYRIsey5danUUlrOa2CNARJ0AAQj2bsmXyGcyoobCVeqgTgN-iFDy7O1QpCkemp8lO92057iaG0cJWM29wBkfWcB0VkV2VU8d1jCG2eyA=w408-h306-k-no" alt="Público de show">
+                    </div>
+                    <div class="card-title">Araújo Vianna Auditorium</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        4.7
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Pepsi On Stage" data-category="shows">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd8ZmDYuohOepYmCx5vSnzQmtq0B33dfNOOczrRfoHcRwSxIIbNqXsOYAq0kSYGFo0nj5x14Gz4V9YdrhSiifA6kcp7Hp_4WorygfN311ch6SVb6WR0LdKfUsZ2_X5VkVtBP8PZHA=w408-h305-k-no" alt="Show grande">
+                    </div>
+                    <div class="card-title">Pepsi On Stage</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        4.9
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Ocidente" data-category="shows">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLefI-9vqTwIKeM58L0Zv1rSPyx1vL8lW5hoPHbIx46kAy7G6shTq0lyg4pVJT-HekoxjlYCxZQDWPMHnBke632cEE_0_tSoXbKEeEJA1P8Vmib4Y6CG6jzehHBu42ZozduEtdXf=w408-h306-k-no" alt="Show intimista">
+                    </div>
+                    <div class="card-title">Ocidente</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        4.5
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: LOJAS DE CDS -->
+        <section class="box highlights" id="lojas">
+            <h3>
+                <svg class="star-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="fill: var(--azul);">
+                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+                Lojas de CDs
+            </h3>
+            
+            <div class="cards-grid" id="lojasGrid">
+                <div class="card searchable-card" data-name="Boca do Disco" data-category="lojas">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TsCpAB9-zkc1a4ch3ll6jdh1rFP_roSftoCjcv34wUjg9UTvYmuithpp1AikO_0cuXO2TePbyORet54oZ_1TA1SLymBw-lDZfIzv2J2M9UpHWMDhpnmLW5q76-WzBcp3KcPywfDg=w224-h298-n-k-no">
+                    </div>
+                    <div class="card-title">Boca do Disco</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        4.0
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Disco´s Lair" data-category="lojas">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROFt-zsYwdGGhZFj0KuTF20tJ6axAnt5bf0-UZCzwqCSFEjJVlQ0R1dObb_yUbJ7GbP6HkJOk6BqSpuh4wBAVydcqV34FRK29mbFZXbqLaDMIhcoxE7Q-Rx9UCdKcecX0Jc1Q=w224-h298-n-k-no">
+                    </div>
+                    <div class="card-title">Disco´s Lair</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        4.9
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Classic Rock" data-category="lojas">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/gps-proxy/ALd4DhEIdp0OqY4UerichAXS92SLPva4x0X95eC4PrVKF7RA-2sDaQUVOXsrDMDU2vZWrY0xWcqTP8PgMSnhtAgBlsfjX6eowesvKMAqCbgJK-YIzcClskseoybe9KuoNTqtjcrfRla1ylxWZVlFy8v43gphihMPa8lL9dEmgXLTSQKhQYZj5FQFqf6pjgwUguUSWvq9snE=w203-h152-k-no">
+                    </div>
+                    <div class="card-title">Classic Rock</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        4.9
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="outrahora store" data-category="lojas">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtdXwrw80cxasIy2XmFBA3al_bc2hD4Z6Aq5OSVYOyi-4AWWyR92knZbYUQHSzYKZGDbZ5CYTSdp-klt535eq2pA93x5fDa-EKZZviAOFDbv5oKdr2cv7zxTIBD6ZFsvyC65Cg3kAl_5cl=w224-h298-n-k-no">
+                    </div>
+                    <div class="card-title">outrahora store</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        5.0
+                    </div>
+                </div>
+
+                <div class="card searchable-card" data-name="Som Retrô & Discos" data-category="lojas">
+                    <div class="card-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rm7-f5yDKlRES9Qp3d48BPscplaSPFfQ-nOE6V45Ngk2V0z3YLmxoLtF3vgSrAe7dcjrKkbbmt-W9l9psMOBCwg7hyzNe9ZI3F7Dob5zzNmr1fCo9OevS9uUIA_5MtwVF5lRXLFFH-SZap=w224-h298-n-k-no">
+                    </div>
+                    <div class="card-title">Som Retrô & Discos de Vinil</div>
+                    <div class="rating">
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        4.9
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AVALIAÇÕES DA COMUNIDADE -->
+        <section class="box reviews">
+            <h3>Avaliações da Comunidade</h3>
+            <div class="review-box">
+                <div class="avatar">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <div class="review-content">
+                    <div class="review-header">
+                        <span class="username">@avaliadorms</span>
+                        <div class="rating">
+                            <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-filled" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                    </div>
+                    <div class="review-details">
+                        <strong>Local:</strong> Divina Comedia<br>
+                        <strong>Avaliação
